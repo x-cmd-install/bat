@@ -14,11 +14,11 @@ x install bat
 
 ## Code insight
 
-Total: **51,098** lines of code across **93** files in the top 5 languages.
+Total: **51,163** lines of code across **93** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 17,821 | 760 | 2,194 | 67 |
+| Rust | 17,886 | 767 | 2,201 | 67 |
 | JavaScript | 6,878 | 1,743 | 1,976 | 4 |
 | Python | 6,855 | 784 | 1,434 | 7 |
 | Sh | 1,631 | 52 | 139 | 11 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.27.0` (2026-11-28)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 61,704 · **Forks**: 2,333 · **Open issues**: 1,656 · **Contributors**: 477
+- **Stars**: 61,743 · **Forks**: 2,334 · **Open issues**: 1,656 · **Contributors**: 481
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 1742 · **Open PRs**: 246 · **Closed issues**: 1325 · **Open issues**: 331 · **Commits**: 4278
+- **Releases**: 44 · **Merged PRs**: 1747 · **Open PRs**: 247 · **Closed issues**: 1326 · **Open issues**: 330 · **Commits**: 4294
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 39 | 27 | 2 | 6 | 66 |
-| last60d | 2026-10-03 | 1 | 56 | 54 | 6 | 9 | 105 |
-| 90d | 2026-09-03 | 1 | 66 | 163 | 12 | 13 | 115 |
-| last180d | 2026-06-05 | 1 | 99 | 198 | 21 | 27 | 167 |
-| 360d | 2025-12-07 | 1 | 198 | 238 | 57 | 45 | 361 |
-| last720d | 2024-12-12 | 4 | 372 | 245 | 139 | 93 | 1111 |
+| 30d | 2026-11-04 | 1 | 39 | 28 | 3 | 5 | 72 |
+| last60d | 2026-10-05 | 1 | 60 | 53 | 7 | 8 | 111 |
+| 90d | 2026-09-05 | 1 | 67 | 163 | 13 | 11 | 121 |
+| last180d | 2026-06-07 | 1 | 104 | 198 | 22 | 26 | 175 |
+| 360d | 2025-12-09 | 1 | 203 | 238 | 57 | 44 | 369 |
+| last720d | 2024-12-14 | 4 | 377 | 246 | 140 | 92 | 1127 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for bat lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:56:37Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:44:22Z._
