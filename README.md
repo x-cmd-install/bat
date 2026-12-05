@@ -14,11 +14,11 @@ x install bat
 
 ## Code insight
 
-Total: **51,163** lines of code across **93** files in the top 5 languages.
+Total: **51,245** lines of code across **93** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 17,886 | 767 | 2,201 | 67 |
+| Rust | 17,968 | 773 | 2,211 | 67 |
 | JavaScript | 6,878 | 1,743 | 1,976 | 4 |
 | Python | 6,855 | 784 | 1,434 | 7 |
 | Sh | 1,631 | 52 | 139 | 11 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,743 · **Forks**: 2,334 · **Open issues**: 1,656 · **Contributors**: 481
+- **Stars**: 61,785 · **Forks**: 2,343 · **Open issues**: 1,659 · **Contributors**: 482
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 1747 · **Open PRs**: 247 · **Closed issues**: 1326 · **Open issues**: 330 · **Commits**: 4294
+- **Releases**: 44 · **Merged PRs**: 1750 · **Open PRs**: 249 · **Closed issues**: 1328 · **Open issues**: 331 · **Commits**: 4304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 39 | 28 | 3 | 5 | 72 |
-| last60d | 2026-10-05 | 1 | 60 | 53 | 7 | 8 | 111 |
-| 90d | 2026-09-05 | 1 | 67 | 163 | 13 | 11 | 121 |
-| last180d | 2026-06-07 | 1 | 104 | 198 | 22 | 26 | 175 |
-| 360d | 2025-12-09 | 1 | 203 | 238 | 57 | 44 | 369 |
-| last720d | 2024-12-14 | 4 | 377 | 246 | 140 | 92 | 1127 |
+| 30d | 2026-11-05 | 1 | 40 | 31 | 5 | 6 | 77 |
+| last60d | 2026-10-06 | 1 | 62 | 56 | 9 | 9 | 116 |
+| 90d | 2026-09-06 | 1 | 69 | 156 | 15 | 12 | 126 |
+| last180d | 2026-06-08 | 1 | 107 | 200 | 23 | 27 | 181 |
+| 360d | 2025-12-10 | 1 | 205 | 240 | 59 | 45 | 375 |
+| last720d | 2024-12-15 | 4 | 380 | 248 | 142 | 93 | 1137 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for bat lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:44:22Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:27:59Z._
