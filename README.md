@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.27.0` (2026-11-28)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 61,922 · **Forks**: 1,997 · **Open issues**: 1,666 · **Contributors**: 504
+- **Stars**: 61,951 · **Forks**: 2,009 · **Open issues**: 1,667 · **Contributors**: 504
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 1787 · **Open PRs**: 292 · **Closed issues**: 1332 · **Open issues**: 334 · **Commits**: 4465
+- **Releases**: 44 · **Merged PRs**: 1788 · **Open PRs**: 298 · **Closed issues**: 1332 · **Open issues**: 335 · **Commits**: 4467
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 56 | 68 | 5 | 7 | 98 |
-| last60d | 2026-10-23 | 1 | 86 | 77 | 8 | 11 | 163 |
-| 90d | 2026-09-23 | 1 | 104 | 117 | 14 | 16 | 196 |
-| last180d | 2026-06-25 | 1 | 141 | 239 | 22 | 28 | 245 |
-| 360d | 2025-12-27 | 1 | 237 | 281 | 59 | 49 | 433 |
-| last720d | 2025-01-01 | 4 | 407 | 291 | 143 | 95 | 1288 |
+| 30d | 2026-11-23 | 1 | 57 | 74 | 5 | 8 | 99 |
+| last60d | 2026-10-24 | 1 | 87 | 83 | 8 | 12 | 164 |
+| 90d | 2026-09-24 | 1 | 105 | 123 | 13 | 17 | 197 |
+| last180d | 2026-06-26 | 1 | 141 | 245 | 22 | 29 | 246 |
+| 360d | 2025-12-28 | 1 | 238 | 287 | 58 | 50 | 434 |
+| last720d | 2025-01-02 | 4 | 408 | 297 | 143 | 96 | 1285 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for bat lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:46:54Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:41:06Z._
