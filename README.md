@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 62,054 · **Forks**: 2,035 · **Open issues**: 1,671 · **Contributors**: 516
+- **Stars**: 62,061 · **Forks**: 2,040 · **Open issues**: 1,671 · **Contributors**: 516
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 1806 · **Open PRs**: 377 · **Closed issues**: 1335 · **Open issues**: 336 · **Commits**: 4521
+- **Releases**: 44 · **Merged PRs**: 1806 · **Open PRs**: 385 · **Closed issues**: 1335 · **Open issues**: 336 · **Commits**: 4521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 57 | 143 | 5 | 10 | 95 |
-| last60d | 2026-11-02 | 1 | 99 | 164 | 8 | 15 | 184 |
-| 90d | 2026-10-03 | 1 | 118 | 189 | 12 | 18 | 218 |
-| last180d | 2026-07-05 | 1 | 150 | 322 | 22 | 31 | 268 |
-| 360d | 2026-01-06 | 1 | 252 | 366 | 57 | 53 | 457 |
-| last720d | 2025-01-11 | 3 | 421 | 376 | 140 | 96 | 1308 |
+| 30d | 2026-12-03 | 0 | 54 | 149 | 5 | 10 | 95 |
+| last60d | 2026-11-03 | 1 | 99 | 172 | 8 | 15 | 184 |
+| 90d | 2026-10-04 | 1 | 118 | 196 | 12 | 18 | 218 |
+| last180d | 2026-07-06 | 1 | 150 | 330 | 21 | 31 | 268 |
+| 360d | 2026-01-07 | 1 | 252 | 374 | 57 | 53 | 457 |
+| last720d | 2025-01-12 | 3 | 421 | 384 | 140 | 96 | 1308 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for bat lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:37:37Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:10:11Z._
